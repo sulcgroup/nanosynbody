@@ -1,0 +1,167 @@
+{
+    type = mutual_trap
+    particle = 2865
+    ref_particle = 115
+    stiff = 0.9
+    r0 = 0.41
+    PBC = 1
+}
+
+{
+    type = mutual_trap
+    particle = 115
+    ref_particle = 2865
+    stiff = 0.9
+    r0 = 0.41
+    PBC = 1
+}
+
+{
+    type = mutual_trap
+    particle = 2877
+    ref_particle = 127
+    stiff = 0.9
+    r0 = 0.41
+    PBC = 1
+}
+
+{
+    type = mutual_trap
+    particle = 127
+    ref_particle = 2877
+    stiff = 0.9
+    r0 = 0.41
+    PBC = 1
+}
+
+{
+    type = mutual_trap
+    particle = 627
+    ref_particle = 5
+    stiff = 0.9
+    r0 = 0.41
+    PBC = 1
+}
+
+{
+    type = mutual_trap
+    particle = 5
+    ref_particle = 627
+    stiff = 0.9
+    r0 = 0.41
+    PBC = 1
+}
+
+{
+    type = mutual_trap
+    particle = 639
+    ref_particle = 17
+    stiff = 0.9
+    r0 = 0.41
+    PBC = 1
+}
+
+{
+    type = mutual_trap
+    particle = 17
+    ref_particle = 639
+    stiff = 0.9
+    r0 = 0.41
+    PBC = 1
+}
+
+{
+    type = mutual_trap
+    particle = 1746
+    ref_particle = 60
+    stiff = 0.9
+    r0 = 0.41
+    PBC = 1
+}
+
+{
+    type = mutual_trap
+    particle = 60
+    ref_particle = 1746
+    stiff = 0.9
+    r0 = 0.41
+    PBC = 1
+}
+
+{
+    type = mutual_trap
+    particle = 1758
+    ref_particle = 72
+    stiff = 0.9
+    r0 = 0.41
+    PBC = 1
+}
+
+{
+    type = mutual_trap
+    particle = 72
+    ref_particle = 1758
+    stiff = 0.9
+    r0 = 0.41
+    PBC = 1
+}
+
+{
+    type = skew_trap
+    particle = 164
+    ref_particle = 3535
+    stdev = 9.0    
+    r0 = 2.1334
+    shape = -30
+    PBC = 1
+}
+
+{
+    type = skew_trap
+    particle = 3535
+    ref_particle = 164
+    stdev = 9.0    
+    r0 = 2.1334
+    shape = -30
+    PBC = 1
+}
+
+{
+    type = skew_trap
+    particle = 54
+    ref_particle = 3607
+    stdev = 9.0    
+    r0 = 2.1334
+    shape = -30
+    PBC = 1
+}
+
+{
+    type = skew_trap
+    particle = 3607
+    ref_particle = 54
+    stdev = 9.0    
+    r0 = 2.1334
+    shape = -30
+    PBC = 1
+}
+
+{
+    type = skew_trap
+    particle = 109
+    ref_particle = 3663
+    stdev = 9.0    
+    r0 = 2.1334
+    shape = -30
+    PBC = 1
+}
+
+{
+    type = skew_trap
+    particle = 3663
+    ref_particle = 109
+    stdev = 9.0    
+    r0 = 2.1334
+    shape = -30
+    PBC = 1
+}

@@ -1,0 +1,59 @@
+{
+    type = skew_trap
+    particle = 110
+    ref_particle = 250
+    stdev = 9
+    shape = -30
+    r0 = 2.1334
+    PBC = 1
+}
+
+{
+    type = skew_trap
+    particle = 250
+    ref_particle = 110
+    stdev = 9
+    shape = -30
+    r0 = 2.1334
+    PBC = 1
+}
+
+{
+    type = skew_trap
+    particle = 55
+    ref_particle = 306
+    stdev = 9
+    shape = -30
+    r0 = 2.1334
+    PBC = 1
+}
+
+{
+    type = skew_trap
+    particle = 306
+    ref_particle = 55
+    stdev = 9
+    shape = -30
+    r0 = 2.1334
+    PBC = 1
+}
+
+{
+    type = skew_trap
+    particle = 0
+    ref_particle = 178
+    stdev = 9
+    shape = -30
+    r0 = 2.1334
+    PBC = 1
+}
+
+{
+    type = skew_trap
+    particle = 178
+    ref_particle = 0
+    stdev = 9
+    shape = -30
+    r0 = 2.1334
+    PBC = 1
+}
